@@ -1,5 +1,7 @@
 # QA Data Generator
 
+![Preview of qa](docs/preview.webp)
+
 A powerful Python application that generates structured question and answer datasets with multiple choice options for quiz games, educational applications, and trivia systems. The system leverages AI models to create accurate answers and plausible distractors (incorrect options) for questions.
 
 > **Perfect for**: Quiz games, educational apps, trivia applications, and Q&A systems
